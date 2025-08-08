@@ -1,0 +1,26 @@
+.header_lista {
+    max-width: 28rem;
+    margin: 50px auto 0 auto;
+    background-color: #edf2f4;
+    padding: 2rem;
+    border: rgb(219, 219, 219) 0.1px solid;
+    border-radius: lg;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.1);
+}
+
+.lista{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: #8d99ae;
+    padding: 1rem;
+}
+.li{
+    width: 100%;
+    margin: 0.5rem;
+    padding: 0.7rem 0.5rem;
+    list-style: none;
+    background-color: #2b2d42;
+    color: #edf2f4;
+}
